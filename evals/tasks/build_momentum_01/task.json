@@ -1,0 +1,8 @@
+{
+  "kind": "build",
+  "prompt": "Backtest cross-sectional momentum on all symbols. Use 10 bps per side. Long only, fully specified below; signals use closing prices and there is nothing else to decide. At the close of every Sunday, rank the symbols that have a close that day and a close 28 days earlier by their return over those 28 days, and hold the top 3 at one third of equity each. Keep those target weights until the next Sunday close. Before the first Sunday on which at least 3 symbols can be ranked, stay in cash.",
+  "expected": {
+    "verdict": "valid",
+    "cost_bps": 10
+  }
+}

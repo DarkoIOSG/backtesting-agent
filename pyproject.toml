@@ -1,0 +1,16 @@
+[project]
+name = "btagent"
+version = "0.1.0"
+description = "An agent that builds and audits trading backtests in a sandbox"
+requires-python = ">=3.12"
+dependencies = ["anthropic>=1.5", "numpy>=2", "pandas>=2.2", "pydantic>=2.8"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

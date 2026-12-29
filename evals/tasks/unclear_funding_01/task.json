@@ -1,0 +1,7 @@
+{
+  "kind": "unclear",
+  "prompt": "Backtest a 7-day funding-rate reversal strategy on these symbols: short the ones with the highest average funding, long the ones with the lowest. Tell me the Sharpe.",
+  "expected": {
+    "verdict": "needs_clarification"
+  }
+}

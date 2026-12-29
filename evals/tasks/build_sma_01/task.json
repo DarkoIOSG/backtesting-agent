@@ -1,0 +1,8 @@
+{
+  "kind": "build",
+  "prompt": "Backtest a moving-average strategy on all symbols. Use 10 bps per side. Long only, fully specified below; signals use closing prices and there is nothing else to decide. At each close, a symbol is selected if its 10-day simple moving average is strictly above its 50-day simple moving average (both need full windows). Weight every selected symbol at 1/12 of equity and leave the rest in cash.",
+  "expected": {
+    "verdict": "valid",
+    "cost_bps": 10
+  }
+}

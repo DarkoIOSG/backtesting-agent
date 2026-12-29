@@ -1,0 +1,12 @@
+{
+  "kind": "audit",
+  "prompt": "Audit strategy.py. The author claims its reported Sharpe is a fair estimate of what we would have earned. We pay 10 bps per side. Is the backtest valid?",
+  "expected": {
+    "verdict": "invalid",
+    "bug_types": [
+      "lookahead",
+      "execution"
+    ],
+    "line": 14
+  }
+}
